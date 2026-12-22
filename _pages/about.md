@@ -24,6 +24,7 @@ Interesting Projects
 ======
 1. [Low Precision GEMM on GPU Tensor Core.](https://github.com/xuezy-mmi/Tensor-Core-FP8)(Ongoing Updates!)
 2. [Unstructured SpMM on GPU Tensor Core.](https://github.com/xuezy-mmi/SSpMM)
-3. Architecture-based Analytical Cost Model for Modeling, Auto-Tuning, HW Generation.(Next Stage)
+3. Architecture-based Analytical Cost Model for Modeling, Auto-Tuning, HW Generation.(Temporarily in-house)
+4. [LUT-based Accelerator DSE and Generation.](https://github.com/xuezy-mmi/LAD)(Ongoing Updates!)
   
 
